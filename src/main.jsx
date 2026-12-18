@@ -39,11 +39,11 @@ class ErrorBoundary extends React.Component {
 }
 
 ReactDOM.createRoot(document.getElementById('root')).render(
-  <React.StrictMode>
+ <React.StrictMode>
+  <ErrorBoundary>
     <GameProvider>
-      <ErrorBoundary>
-        <RouterProvider router={router} />
-      </ErrorBoundary>
+      <RouterProvider router={router} />
     </GameProvider>
-  </React.StrictMode>
+  </ErrorBoundary>
+</React.StrictMode>
 )
