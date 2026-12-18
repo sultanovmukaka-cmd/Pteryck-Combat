@@ -88,7 +88,7 @@ export default function MascotButton() {
         <div className="w-full h-full rounded-full p-2 bg-gradient-to-b from-indigo-400/50 via-purple-500/40 to-indigo-900/60 shadow-[0_18px_40px_rgba(79,70,229,0.45)] mascot-breathe">
           <div className="w-full h-full rounded-full overflow-hidden bg-[#1b1640] ring-2 ring-white/15">
             <img
-              src="/petryck.jpg"
+              src={`${import.meta.env.BASE_URL}petryck.jpg`}
               alt="Кролик Бобо с капустой"
               draggable={false}
               className="w-full h-full object-cover pointer-events-none select-none"

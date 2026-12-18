@@ -8,7 +8,9 @@ const initialState = { coins: 0, total: 0, taps: 0, energy: 100, levels: {} }
 function load() {
   try {
     const raw = localStorage.getItem(SAVE_KEY)
-    return raw ? { ...initialState, ...JSON.parse(raw) } : initialState
+    if (!raw) return initialState
+    const parsed = JSON.parse(raw)
+    return parsed && typeof parsed === 'object' ? { ...initialState, ...parsed } : initialState
   } catch {
     return initialState
   }
